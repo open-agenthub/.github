@@ -8,8 +8,8 @@
 
 - **Keep working off your laptop, with access to internal apps.** Give an agent a task on an independent host, with the network access and credentials it needs. Return to the workspace to inspect its work and answer decisions.
 - **Coordinate a digital software team.** Take a brief through development, a separate review, release coordination and an announcement. You configure the roles, tools and publishing permissions. [See how we use our own AI-led team](https://open-agenthub.github.io/blog/meet-our-ai-leads/).
-- **Use web apps and check apps being developed.** Supported running sessions have a real browser for reading pages, filling forms and inspecting web applications, including apps without their own API or MCP server. Scheduled sessions currently run without the integrated browser.
-- **Use a model endpoint in your own network.** Claude Code, Codex and OpenCode support compatible own endpoints. AgentHub can stay on an internal address; no public inbound access is required. [Explore local models and private access](https://open-agenthub.github.io/blog/local-models-private-network/).
+- **Use web apps and check apps being developed.** Running Claude Code, Codex, OpenCode and OpenClaw sessions can use the integrated browser when enabled: read pages, fill forms and inspect web applications, including apps without their own API or MCP server. Scheduled sessions currently run without the integrated browser.
+- **Use a model endpoint in your own network.** Claude Code, Codex and OpenCode support compatible own endpoints. AgentHub can stay on an internal address; no public inbound access is required. Model ports other than 80 and 443 need to be allowed in the installation. [Explore local models and private access](https://open-agenthub.github.io/blog/local-models-private-network/).
 
 Your host and chosen model endpoint need to remain available. Access to internal systems depends on your network configuration and the permissions you grant.
 
@@ -27,6 +27,6 @@ An agent can request a named secret. Enter it in AgentHub's form, or reuse the v
 
 ## Community and Enterprise
 
-The **Community core is AGPL-3.0**, including agent coordination and secret management. Optional human-team sharing and organisation features use a commercial **Enterprise** licence. Infrastructure and any paid model usage have separate costs.
+The **Community core is AGPL-3.0**, including agent coordination and secret management. The **Enterprise** code in `ee/` is source-available under its own commercial licence, covering optional human-team sharing and organisation features. Infrastructure and any paid model usage have separate costs.
 
 [Documentation](https://open-agenthub.github.io/docs/) · [Release notes](https://github.com/open-agenthub/open-agenthub/releases) · [Report an issue](https://github.com/open-agenthub/open-agenthub/issues) · [Contact](mailto:open-agenthub@mail.on-mb.com)
